@@ -1,6 +1,6 @@
 # CP6 Playtest
 
-> **AI disclosure:** Claude Code drafted the tester instructions and this template. It also compiled the Testers and Findings tables and "What surprised me" from my testers' forms. The "Changes I'm making" and "What I'm not changing, and why" sections are written by me. The testers' original forms are in [playtest_feedback/](playtest_feedback/).
+> **AI disclosure:** Claude Code drafted the tester instructions and this template. It also compiled the Testers and Findings tables from my testers' forms. "What surprised me", "Changes I'm making" and "What I'm not changing, and why" are written by me. The testers' original forms are in [playtest_feedback/](playtest_feedback/).
 
 ## Script
 
@@ -41,7 +41,7 @@ The two testers cover different perspectives: a clicker veteran who pushed the s
 
 Both testers gave Fun 3/5, Difficulty 2/5 (slightly too easy) and Would play again 2/5. Their favourite moments matched too: Coworkers working on their own, and the "Experience is now x…" payoff after a job.
 
-**What surprised me:** in CP5, the bot that took every loan always went bankrupt, but Omar took loans aggressively and won in about 8 minutes. A human stops buying and pays the debt down; the bot never does. The two testers also read the same Payday Loan button in opposite ways: one saw free money, the other a trap.
+**What surprised me:** CP5, the bot that took every loan, went bankrupt always. Omar took loans aggressively and won in about 8 minutes. The human stops buying and pays off the debt. The bot never does. The two testers also read the same Payday Loan button in opposite ways: one saw free money, the other a trap.
 
 ## Changes I'm making
 
