@@ -1,0 +1,110 @@
+CLOCKED IN - PLAYTEST INSTRUCTIONS
+==================================
+
+Thanks for testing my game! It takes about 15-20 minutes per person.
+I'm testing the GAME, not you. There are no wrong answers, and
+"I was confused" or "I was bored" is the most useful thing you can tell me.
+
+I NEED 2 PEOPLE
+---------------
+I need feedback from 2 different people, so please play it yourself AND
+get one other person to play it too (friend, sibling, roommate...).
+Different perspectives help most: ideally one person who plays games a lot
+and one who doesn't, or one who knows clicker games and one who doesn't.
+- Each person plays separately, on their own.
+- The second person shouldn't watch the first one play or hear what they
+  thought before playing.
+- Each person fills in their OWN copy of the questions in section 3.
+
+You need a Mac with Apple Silicon (M1 or newer), macOS 12 or later.
+
+
+1. START THE GAME
+-----------------
+1. Unzip the folder. Keep everything inside it together.
+2. Right-click "Play Clocked In.command" and choose Open, then Open again.
+3. If macOS says it "can't be opened" or "developer cannot be verified":
+   - Open System Settings > Privacy & Security
+   - Scroll down and click "Open Anyway" next to clocked_in
+   - Then right-click "Play Clocked In.command" > Open again
+   (This is because I'm a student and the game isn't signed by Apple.)
+   If it still won't open: open Terminal, type   xattr -dr com.apple.quarantine
+   then a space, drag the game folder into the Terminal window, press Enter,
+   and try again.
+
+Sound is on, so headphones or speakers help.
+
+
+2. PLAY
+-------
+- Do NOT read anything else in the folder or look anything up first.
+  Everything you need should be on the title screen. If it isn't,
+  that's something I need to know.
+- Don't message me with questions while playing. If you get stuck,
+  write down where and what you tried.
+- Play for AT LEAST 10 MINUTES, or until you win or lose.
+  After that, keep going or play again if you want to. Note that too.
+- Keep a notes file open (or paper) and jot down anything the MOMENT
+  you think it, with roughly how long you'd been playing. For example:
+     "~1 min - not sure what the buttons on the right do"
+     "~4 min - who is this guy walking in??"
+     "~7 min - this part is slow"
+  Anything counts: confused, bored, surprised, annoyed, fun, unfair.
+
+The game doesn't record or send anything. When you're done, just close it.
+
+
+3. ANSWER THE QUESTIONS
+-----------------------
+Each person copies everything between the lines below into a message or
+text file, fills it in, and answers right after playing while it's fresh.
+Short answers are fine. Be honest, you won't hurt my feelings.
+
+-------------------------------- COPY FROM HERE --------------------------------
+CLOCKED IN - PLAYTEST FEEDBACK
+
+Name (first name only):
+How often do you play video games? (never / sometimes / often):
+Have you played clicker / idle games before (e.g. Cookie Clicker)? (yes / no):
+
+ABOUT YOUR SESSION
+How long did you play (roughly)?:
+How did it end? (won / went bankrupt / stopped playing / other):
+Which job title did you reach?:
+Did you play more than once? If yes, why?:
+
+UNDERSTANDING
+1. In your own words, what is the goal of the game?:
+2. What was confusing, if anything? When?:
+3. Did you read the title screen? All of it, some, or skipped it?:
+
+THE GAME
+4. What did the man in the suit do? When did you first notice him,
+   and why do you think he showed up?:
+5. Did you take a Payday Loan? Why or why not? Was it worth it?:
+6. What happened when your debt reached $0? Was it clear what to do?:
+7. Which upgrade did you find most useful? Any you never bought?:
+
+FEELING
+8. Was there a moment you felt bored? When?:
+9. Was anything unfair or frustrating?:
+10. What was the best moment?:
+11. Rate it 1-5 (1 = not at all, 5 = a lot):
+    Fun:
+    Clear what to do:
+    Difficulty (1 = too easy, 3 = just right, 5 = too hard):
+    Would play again:
+12. If you could change ONE thing, what would it be?:
+13. Anything else?:
+
+YOUR NOTES FROM WHILE PLAYING (paste them here):
+
+-------------------------------- COPY TO HERE ----------------------------------
+
+
+4. SEND ME
+----------
+Two filled-in copies of the feedback (one per person), including each
+person's notes from while playing.
+
+Thanks!

@@ -162,12 +162,12 @@ The debt system adds a small amount of anxiety that normal clicker games don't h
 | 3 | Intern | $6,000 | $4 |
 | 4 | Cubicle Drone | $50,000 | $16 |
 | 5 | Middle Manager | $400,000 | $64 |
-| 6 | CEO | $3,000,000 | $256 |
+| 6 | CEO | $2,000,000 | $256 |
 
 - Within a job, upgrades unlock as the debt is paid down (Budget App at 15%, Refinance at 30%).
 - Each job starts with more debt and pays more. The Experience multiplier (+0.5× per job) makes each new job faster than the last.
 - The job titles are a small humorous reward for each quit.
-- Target session: roughly **10 minutes** from Janitor to CEO. Starting debts were doubled at CP5 after bot playtests showed ~5.5-minute runs. See [balancing.md](balancing.md).
+- Target session: roughly **10 minutes** from Janitor to CEO. Starting debts were doubled at CP5 after bot playtests showed ~5.5-minute runs. See [balancing.md](balancing.md). CEO debt cut from $3M to $2M at CP6 after both playtesters said the last job dragged (see [playtest.md](playtest.md)).
 
 ## Themes
 
@@ -180,6 +180,8 @@ N/A
 ## Scope (locked at CP2, 06/10/2026)
 
 Ranked within each tier. After CP2, scope changes need a conversation with the TA, not just a commit.
+
+**Feature freeze:** declared at CP6 (week of Nov 23, 2026). After that, only bug fixes, balance values and polish.
 
 ### Must-have
 

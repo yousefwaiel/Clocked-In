@@ -1,0 +1,77 @@
+CLOCKED IN - PLAYTEST FEEDBACK
+
+Name (first name only): Sara
+How often do you play video games? (never / sometimes / often): sometimes (phone games mostly)
+Have you played clicker / idle games before (e.g. Cookie Clicker)? (yes / no): no
+
+ABOUT YOUR SESSION
+How long did you play (roughly)?: ~13 min
+How did it end? (won / went bankrupt / stopped playing / other): won
+Which job title did you reach?: CEO
+Did you play more than once? If yes, why?: No. I won and didn't feel there was a reason to go again.
+
+UNDERSTANDING
+1. In your own words, what is the goal of the game?:
+   Click to earn money and pay off debt so you can get better jobs. Get to CEO.
+
+2. What was confusing, if anything? When?:
+   - Start: I didn't know how much of my money goes to debt vs. what I keep. The number in my pocket felt small and I wasn't sure why.
+   - ~1 min: When the debt hit $0 it said "Quit". I thought quit = end the game and lose everything. I sat there for a bit before pressing Q.
+   - "Interest 0.30%/s" - I don't know what that means in practice. Is that a lot?
+   - I didn't understand Refinance until later. "Interest rate x0.7" doesn't say why I should care.
+
+3. Did you read the title screen? All of it, some, or skipped it?:
+   Some. First 3 lines, then clicked to start. Went back later to read the rest after I got confused about quitting.
+
+THE GAME
+4. What did the man in the suit do? When did you first notice him, and why do you think he showed up?:
+   I never really saw him. Maybe once near the end? I didn't take loans so I guess I never got in enough trouble. I only knew about him from the title screen.
+
+5. Did you take a Payday Loan? Why or why not? Was it worth it?:
+   No. "Adds debt" sounded like a trap, and the screen says if debt doubles you lose. I played it safe. Not sure if that was smart or slow.
+
+6. What happened when your debt reached $0? Was it clear what to do?:
+   It said to quit for a better job. The words were clear but the word "quit" scared me. "Get promoted" or "Apply for next job" would make more sense.
+
+7. Which upgrade did you find most useful? Any you never bought?:
+   Hire Coworker - I liked watching them work. Never bought Payday Loan. Bought Refinance once by accident while trying to buy something else.
+
+FEELING
+8. Was there a moment you felt bored? When?:
+   CEO part. The number was huge ($3,000,000) and it felt like it would never go down. I just held space and waited. Also the 2nd and 3rd jobs felt like repeats.
+
+9. Was anything unfair or frustrating?:
+   Nothing unfair. Mildly annoying that my upgrades go away when I change jobs - I didn't expect that.
+
+10. What was the best moment?:
+    Paying off the first debt and getting the "Experience" message. Felt like I was actually progressing. The cha-ching sound is satisfying too.
+
+11. Rate it 1-5 (1 = not at all, 5 = a lot):
+    Fun: 3
+    Clear what to do: 3
+    Difficulty (1 = too easy, 3 = just right, 5 = too hard): 2
+    Would play again: 2
+
+12. If you could change ONE thing, what would it be?:
+    Rename "Quit" to "Get promoted" (or similar) and tell me what I keep and what I lose before I press it.
+
+13. Anything else?:
+    - The title screen is too much text at once. Maybe teach things as they happen (e.g. show the loan explanation when the button first lights up).
+    - The game is funny - debt, payday loans, getting buried by interest as a barista. I'd lean into the jokes more, like little messages from the boss or the collector.
+    - A progress bar or "x% paid" for each job would help me feel the CEO part moving.
+
+YOUR NOTES FROM WHILE PLAYING (paste them here):
+~0 min - lots of text, reading a bit then just starting
+~0.5 min - clicking WORK. money pops up, nice sound
+~1 min - debt $0?? already? says QUIT. scared to press it
+~1.5 min - pressed Q. ok it's a new job, phew. "experience" what does that do
+~2 min - where did my coworkers go
+~3 min - payday loan "adds debt" no thank you
+~4 min - interest 0.3%/s?? is that bad
+~5 min - bought refinance by mistake (pressed 4?) whatever
+~6 min - intern -> cubicle drone, debt getting big
+~8 min - middle manager. coworkers doing a lot, I'm mostly holding space
+~9 min - CEO 3 million debt omg
+~10 min - still going down slowly. kind of boring now
+~12 min - almost there
+~13 min - DEBT-FREE CEO! "thanks for working here" lol. done

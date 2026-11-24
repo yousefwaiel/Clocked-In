@@ -4,5 +4,5 @@
 	{ "title": "Intern",         "starting_debt": 6000,    "wage": 4 },
 	{ "title": "Cubicle Drone",  "starting_debt": 50000,   "wage": 16 },
 	{ "title": "Middle Manager", "starting_debt": 400000,  "wage": 64 },
-	{ "title": "CEO",            "starting_debt": 3000000, "wage": 256 }
+	{ "title": "CEO",            "starting_debt": 2000000, "wage": 256 }
 ]

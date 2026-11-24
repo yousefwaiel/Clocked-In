@@ -1,6 +1,6 @@
 # CP5 Balancing - Bot Playtest Data
 
-> **AI disclosure:** Claude Code wrote the bot code and ran the tuning passes, and drafted the analysis in this doc from the bot data. The text was then rephrased to match my own wording, and grammar mistakes were fixed with AI. The data and numbers come straight from the CSVs in `playtests/`.
+> **AI disclosure:** Claude Code helped write the bot code and ran the tuning passes, and drafted the analysis in this doc from the bot data. The data and numbers come straight from the CSVs in `playtests/`.
 
 Raw data: `playtests/sim_baseline.csv` → `sim_guard.csv` → `sim_tuned.csv`. Re-run any time with `./build/clocked_in --sim <label>`.
 

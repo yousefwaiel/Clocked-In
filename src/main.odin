@@ -20,13 +20,21 @@ main :: proc() {
 	}
 	defer game_destroy(&game)
 
+	// --log records your own sessions to playtests/, off by default
+	logging := len(os.args) > 1 && os.args[1] == "--log"
+	log: Session_Log
+	defer if logging do session_save(&log)
+
 	assets := assets_load()
 	defer assets_unload(&assets)
 	rl.SetMasterVolume(game.tuning.volume)
 
 	for !rl.WindowShouldClose() && !game.should_exit {
 		actions := input_poll()
-		game_update(&game, actions, rl.GetFrameTime())
+		prev := game.state
+		dt := rl.GetFrameTime()
+		game_update(&game, actions, dt)
+		if logging do session_track(&log, game, prev, actions, dt)
 		play_sounds(assets, game.sounds)
 
 		rl.BeginDrawing()

@@ -43,6 +43,10 @@ Run headless playtest bots (no window) and write per-job results to `playtests/s
 
 See [docs/balancing.md](docs/balancing.md) for what the bots do and the CP5 results.
 
+## Playtest logging
+
+Off by default. Run `./build/clocked_in --log` to record your own sessions to `playtests/session_<unix time>.csv` (one row per job: time, clicks, upgrades, loans, pauses, collector visits, outcome). Testers' builds record nothing.
+
 ## Controls
 
 | Input | Action |
@@ -74,6 +78,7 @@ src/
   entities.odin   Entity data (work button, coworkers, popups, collector) and their update
   collector.odin  Debt Collector state machine and scripted path
   sim.odin        headless balancing bots (--sim)
+  session_log.odin  records real playtest sessions to CSV
   economy.odin    job/upgrade/tuning types and the formulas that use them
   data.odin       loads data/*.json at startup
   assets.odin     loads sounds once at startup, plays the ones update asked for

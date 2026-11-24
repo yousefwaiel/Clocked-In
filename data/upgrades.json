@@ -12,11 +12,11 @@
 		"base_cost": 3.0, "cost_growth": 1.8, "max_owned": 4, "unlock_at": 0.15, "is_loan": false
 	},
 	"Refinance": {
-		"name": "Refinance", "blurb": "Interest rate x0.7",
+		"name": "Refinance", "blurb": "Debt grows 30% slower",
 		"base_cost": 5.0, "cost_growth": 2.0, "max_owned": 3, "unlock_at": 0.30, "is_loan": false
 	},
 	"Payday_Loan": {
-		"name": "Payday Loan", "blurb": "Pay x1.5, but adds debt",
+		"name": "Payday Loan", "blurb": "Pay x1.4, but adds debt",
 		"base_cost": 0, "cost_growth": 1.5, "max_owned": 4, "unlock_at": 0.0, "is_loan": true
 	}
 }

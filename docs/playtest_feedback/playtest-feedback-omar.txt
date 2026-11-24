@@ -1,0 +1,82 @@
+CLOCKED IN - PLAYTEST FEEDBACK
+
+Name (first name only): Omar
+How often do you play video games? (never / sometimes / often): often
+Have you played clicker / idle games before (e.g. Cookie Clicker)? (yes / no): yes - Cookie Clicker, Adventure Capitalist, Universal Paperclips
+
+ABOUT YOUR SESSION
+How long did you play (roughly)?: ~20 min total (two runs)
+How did it end? (won / went bankrupt / stopped playing / other): Run 1 won (Debt-Free CEO, ~8 min). Run 2 went bankrupt on purpose.
+Which job title did you reach?: CEO
+Did you play more than once? If yes, why?: Yes. I won without ever really meeting the Debt Collector, so I replayed and spammed loans to see what he does. Bankrupt as Cubicle Drone a few seconds after taking the job.
+
+UNDERSTANDING
+1. In your own words, what is the goal of the game?:
+   Pay off each job's debt, quit for a better job, repeat until you're a debt-free CEO. Don't let interest double your debt.
+
+2. What was confusing, if anything? When?:
+   - The Payday Loan button says "Pay x1.5" but the boost felt smaller than 50%. Either the label or the number is off.
+   - "Bankrupt at $X" is clear, but I didn't know where the Debt Collector's line was. He just showed up.
+   - Didn't know if quitting a job keeps my upgrades. Turns out I start over except "Experience". Should be said before I press Q, not after.
+
+3. Did you read the title screen? All of it, some, or skipped it?:
+   All of it, because I'm that guy. It's a wall of 8 lines though. Most people will read the first two.
+
+THE GAME
+4. What did the man in the suit do? When did you first notice him, and why do you think he showed up?:
+   Run 1: walked in around the Barista job right after I took loans, stood there, then walked out without doing anything. Guessed it was because my debt went up.
+   Run 2: he actually took my cash. That's when I understood him. In a normal run he's mostly a guy who walks in and leaves - kind of a wasted feature.
+
+5. Did you take a Payday Loan? Why or why not? Was it worth it?:
+   Yes, all 4, every job, immediately. They're free money. The extra debt never mattered because interest is slow and pay goes up a lot. There's no reason NOT to take them, so it's not really a decision.
+
+6. What happened when your debt reached $0? Was it clear what to do?:
+   Big "DEBT PAID! Quit (Q) for a better-paying job." Clear for me. Funny that "quit" also means "go back to title" in the pause menu - I hesitated for a second.
+
+7. Which upgrade did you find most useful? Any you never bought?:
+   Most useful: Payday Loan, then Coworkers. Never bought Refinance after job 2 - interest wasn't a threat with loans + Budget App.
+
+FEELING
+8. Was there a moment you felt bored? When?:
+   CEO. It took about as long as all the other jobs combined. It's the same loop with bigger numbers, so the last ~4 min dragged.
+   Also Janitor and Barista felt identical - same speed, same moves.
+
+9. Was anything unfair or frustrating?:
+   Run 2 bankrupt basically instantly after starting Cubicle Drone. One second I'm fine, next second game over. No warning I could react to.
+
+10. What was the best moment?:
+    The first time Coworkers start working on their own and the debt bar moves without me clicking. Also the "Experience is now x..." popup after quitting - nice payoff.
+
+11. Rate it 1-5 (1 = not at all, 5 = a lot):
+    Fun: 3
+    Clear what to do: 4
+    Difficulty (1 = too easy, 3 = just right, 5 = too hard): 2
+    Would play again: 2
+
+12. If you could change ONE thing, what would it be?:
+    Make Payday Loans an actual gamble. Right now max loans = fastest win, always. Make the collector trigger earlier for loan users, or make loan debt grow faster, so taking one is a real risk.
+
+13. Anything else?:
+    - Nothing to do after winning. Even a "best time" or a harder mode would make me replay.
+    - Shorten the CEO stage or give it one new mechanic.
+    - Show a small marker on the debt bar where the collector shows up and where bankruptcy is.
+    - Noticed a "playtests" folder with a CSV appeared next to the game after I played. Your readme says it doesn't record anything - fine by me, but say so.
+
+YOUR NOTES FROM WHILE PLAYING (paste them here):
+~0 min - read title. lots of text. ok got it, clicker
+~0.5 min - Janitor debt $100 lol. coworker costs $1 instant buy
+~1 min - payday loan has no cost?? taking it
+~1 min - done janitor already. Q
+~1.5 min - experience x1.5 nice
+~2 min - barista feels same as janitor
+~2.5 min - guy in suit walked in... and left? what was that
+~3 min - budget app unlocked mid job, cool
+~4 min - loans again. no downside so far
+~5 min - middle manager. coworkers doing most of the work now, I'm just holding space
+~6 min - CEO, $3M debt. here we go
+~7 min - still CEO. bit slow
+~8 min - DEBT-FREE CEO. no post-game?
+~9 min - run 2: take every loan as fast as possible to see the collector
+~10 min - he took my cash! ok THAT's what he does
+~11 min - cubicle drone -> bankrupt in like 5 sec. brutal
+~12 min - "Fewer loans, or Refinance sooner" - fair, but I had no time to refinance

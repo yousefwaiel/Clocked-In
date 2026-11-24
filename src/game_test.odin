@@ -1,5 +1,8 @@
 package clocked_in
 
+import "core:fmt"
+import "core:os"
+import "core:strings"
 import "core:testing"
 
 // odin test src
@@ -218,4 +221,46 @@ collector_adds_late_fee_when_broke :: proc(t: ^testing.T) {
 	run_for(&g, 1)
 	interest_only := debt * (1 + interest_rate(g))
 	testing.expect(t, g.debt > interest_only)
+}
+
+step :: proc(g: ^Game, l: ^Session_Log, actions: Actions, dt: f32) {
+	prev := g.state
+	game_update(g, actions, dt)
+	session_track(l, g^, prev, actions, dt)
+}
+
+@(test)
+session_log_records_each_job :: proc(t: ^testing.T) {
+	g: Game
+	game_init(&g)
+	defer game_destroy(&g)
+	l := Session_Log{path = "build/test_session.csv"} // keep test files out of playtests/
+	defer delete(l.rows)
+
+	step(&g, &l, {.Confirm}, 0)
+	step(&g, &l, {.Work}, 0.1)
+	step(&g, &l, {.Work}, 0.1)
+	g.debt = 0
+	step(&g, &l, {.Quit}, 0.1)
+
+	step(&g, &l, {}, END_SCREEN_DELAY)
+	step(&g, &l, {.Confirm}, 0)
+	g.debt = bankrupt_limit(g)
+	step(&g, &l, {}, 0.1)
+
+	testing.expect_value(t, len(l.rows), 2)
+	testing.expect_value(t, l.rows[0].outcome, "quit")
+	testing.expect_value(t, l.rows[0].clicks, 2)
+	testing.expect_value(t, l.rows[1].job, 1)
+	testing.expect_value(t, l.rows[1].outcome, "bankrupt")
+	testing.expect(t, os.exists(l.path)) // saved without closing the game
+}
+
+@(test)
+loan_label_matches_tuning :: proc(t: ^testing.T) {
+	g: Game
+	game_init(&g)
+	defer game_destroy(&g)
+	want := fmt.tprintf("x%v", g.tuning.loan_wage_mult)
+	testing.expect(t, strings.contains(g.upgrades[.Payday_Loan].blurb, want))
 }

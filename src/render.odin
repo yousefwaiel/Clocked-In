@@ -33,9 +33,9 @@ game_draw :: proc(g: Game) {
 		next := g.jobs[g.job_index + 1]
 		draw_overlay(
 			g,
-			"YOU QUIT!",
+			"NEXT JOB!",
 			fmt.tprintf("New job: %s, starting %s in debt", next.title, money(next.starting_debt)),
-			fmt.tprintf("Experience is now x%.1f: every paycheck is bigger", xp_multiplier(g)),
+			fmt.tprintf("Experience is now x%.1f. Cash and upgrades reset.", xp_multiplier(g)),
 			true,
 		)
 
@@ -73,7 +73,7 @@ draw_title :: proc() {
 		"Payday Loans raise your pay, but they add debt.",
 		"Interest grows your debt. If it doubles, you're bankrupt.",
 		"Let debt pile up and the Debt Collector walks in to take your cash.",
-		"Debt at zero? QUIT (Q) for a better job. Experience carries over.",
+		"Debt at zero? NEXT JOB (Q). You keep Experience, upgrades reset.",
 	}
 	for line, i in lines {
 		text_centered(line, cx, 240 + f32(i) * 30, 20, COLOR_MUTED)
@@ -134,10 +134,12 @@ draw_debt_bar :: proc(g: Game) {
 	// collector shows up past this
 	alarm_x := bar.x + bar.width * f32(g.starting_debt * g.tuning.collector_approach_at / limit)
 	rl.DrawRectangle(i32(alarm_x), i32(bar.y) - 4, 2, i32(bar.height) + 8, COLOR_ACCENT)
+	text("COLLECTOR", alarm_x + 6, bar.y + 7, 10, COLOR_ACCENT)
 
 	y := bar.y + bar.height + 8
 	if g.debt <= 0 {
-		text("DEBT PAID! Quit (Q) for a better-paying job.", bar.x, y, 18, COLOR_CASH)
+		text("DEBT PAID! Next job (Q) for better pay.", bar.x, y, 18, COLOR_CASH)
+		text("You keep Experience. Cash and upgrades reset.", bar.x, y + 22, 14, COLOR_MUTED)
 	} else {
 		text(
 			fmt.tprintf("Debt %s    Bankrupt at %s    Interest %.2f%%/s", money(g.debt), money(limit), interest_rate(g) * 100),
@@ -228,11 +230,11 @@ draw_upgrade_panel :: proc(g: Game) {
 	if g.debt <= 0 {
 		color := hovered(r) ? rl.Color{140, 230, 160, 255} : COLOR_CASH
 		rl.DrawRectangleRounded(r, 0.2, 8, color)
-		label := is_last_job(g) ? "RETIRE  [Q]" : "QUIT JOB  [Q]"
+		label := is_last_job(g) ? "RETIRE  [Q]" : "NEXT JOB  [Q]"
 		text_centered(label, r.x + r.width / 2, r.y + 16, 24, COLOR_DARK)
 	} else {
 		rl.DrawRectangleRounded(r, 0.2, 8, COLOR_DARK)
-		text_centered("Pay off your debt to quit", r.x + r.width / 2, r.y + 19, 18, COLOR_MUTED)
+		text_centered("Pay off debt to move on", r.x + r.width / 2, r.y + 19, 18, COLOR_MUTED)
 	}
 }
 
