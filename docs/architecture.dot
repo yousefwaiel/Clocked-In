@@ -1,0 +1,46 @@
+digraph G {
+  graph [rankdir=LR, fontname="Helvetica", bgcolor="#F6F4EE", pad=0.4, nodesep=0.45, ranksep=0.7, label="Clocked In: architecture (one frame of main.odin, left to right)", labelloc=t, fontsize=20];
+  node  [shape=box, style="rounded,filled", fillcolor="#FFFFFF", color="#14213D", fontname="Helvetica", fontsize=13, margin="0.18,0.1"];
+  edge  [color="#4A5568", fontname="Helvetica", fontsize=11];
+
+  subgraph cluster_start { label="Startup (once)"; style="rounded,dashed"; color="#4A5568"; fontsize=13;
+    data [label="data.odin\nload_data()\nreads data/*.json", fillcolor="#E3F1E8"];
+    json [label="data/\ntuning.json · jobs.json · upgrades.json", shape=folder, fillcolor="#ECE8DD"];
+    assets [label="assets.odin\nassets_load()\nsounds loaded once", fillcolor="#E3F1E8"];
+    snd [label="assets/sounds/*.ogg", shape=folder, fillcolor="#ECE8DD"];
+  }
+
+  raylib_in [label="Raylib\nkeys + mouse", shape=ellipse, fillcolor="#ECE8DD"];
+  input [label="input.odin\ninput_poll()\n→ Actions (bit_set)"];
+  layout [label="layout.odin\nshared screen rects", fillcolor="#ECE8DD"];
+
+  subgraph cluster_update { label="game_update(&game, actions, dt): the ONLY place state changes"; style="rounded,filled"; fillcolor="#FBEFE6"; color="#B8430F"; fontsize=13;
+    states [label="Game state machine\nTitle → Playing ⇄ Paused\nPlaying → Job_Complete → Playing\nPlaying → Game_Over / Victory → Title"];
+    economy [label="economy.odin\nwages, interest, upgrades,\nloan guard, Experience"];
+    entities [label="entities.odin\nwork button, coworkers, popups"];
+    collector [label="collector.odin\nDebt Collector FSM\nAway → Approaching → Collecting → Leaving\n(in at 115%, out below 105%)"];
+  }
+
+  game [label="Game struct\n(cash, debt, job, upgrades,\nentities, sounds bit_set)", shape=cylinder, fillcolor="#FFF6D6"];
+  render [label="render.odin\ngame_draw(game)\nGame passed BY VALUE"];
+  play [label="assets.odin\nplay_sounds(flags)"];
+  raylib_out [label="Raylib\nwindow + audio", shape=ellipse, fillcolor="#ECE8DD"];
+
+  subgraph cluster_head { label="Headless callers (no window)"; style="rounded,dashed"; color="#1F7A4D"; fontsize=13;
+    tests [label="game_test.odin\n19 logic tests", fillcolor="#E3F1E8"];
+    sim [label="sim.odin  (--sim)\n16 balancing bots → playtests/*.csv", fillcolor="#E3F1E8"];
+  }
+
+  json -> data; snd -> assets;
+  data -> game [label="tuning, jobs,\nupgrades"];
+  raylib_in -> input; layout -> input; layout -> render;
+  input -> states [label="Actions"];
+  states -> economy; states -> entities; entities -> collector [style=dashed, label="collector is\nan entity"];
+  economy -> game [dir=both]; entities -> game [dir=both]; collector -> game [dir=both];
+  game -> render [label="read-only copy"];
+  game -> play [label="sound flags"];
+  assets -> play [style=dashed];
+  render -> raylib_out; play -> raylib_out;
+  tests -> states [color="#1F7A4D", label="same game_update"];
+  sim -> states [color="#1F7A4D"];
+}
