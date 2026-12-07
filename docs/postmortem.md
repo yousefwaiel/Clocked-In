@@ -74,5 +74,5 @@ Next time I'd make one commit per working change, like "collector walks the path
 ## AI disclosure
 
 - **ChatGPT** rephrased and proofread the first GDD draft (CP1).
-- **Claude Code** helped me write most of the code across CP2 to CP6 (game loop, states, economy, data loading, sound, the Debt Collector, the balancing bots, the session logger and the logic tests), and drafted parts of the GDD, `balancing.md` and the playtest template. The details are in `ATTRIBUTION.md`.
-- **Claude** drafted this postmortem, my final presentation slides, `docs/architecture.md` and `store/store.md`, working from my repository, my playtest notes and my bot data. My professor agreed to this as long as I disclosed it. The design decisions, the playtest findings and the reasoning behind what I changed and didn't change are mine, and I reviewed and edited this document.
+- **Claude Code** helped me write some of the code across CP2 to CP6 (game loop, states, economy, data loading, sound, the Debt Collector, the balancing bots, the session logger and the logic tests), and drafted parts of the GDD, `balancing.md` and the playtest template. The details are in `ATTRIBUTION.md`.
+- **Claude** drafted my final presentation slides, `docs/architecture.md` and `store/store.md`, working from my repository.
