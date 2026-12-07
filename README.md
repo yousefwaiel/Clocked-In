@@ -2,9 +2,12 @@
 
 A debt-payoff clicker. Click **Work** to earn wages, let part of every paycheck pay down your debt, buy upgrades with the rest, and quit for a better job once you're debt-free. Go from Janitor to a debt-free CEO without letting interest bankrupt you.
 
-Design: [docs/gdd.md](docs/gdd.md)
+Design: [docs/gdd.md](docs/gdd.md) · Architecture: [docs/architecture.md](docs/architecture.md) · Postmortem: [docs/postmortem.md](docs/postmortem.md) · Store page: [store/store.md](store/store.md)
 
-Run it from the repository root: the game reads `data/` and `assets/` relative to where you start it.
+## Download and play (no compiler needed)
+
+Get `Clocked-In-macOS.zip` from the [Releases](https://github.com/yousefwaiel/Clocked-In/releases) page, unzip it, open Terminal in the unzipped folder and run `./clocked_in`. The game reads `data/` and `assets/` from the folder you start it in. If macOS blocks it because it's from an unidentified developer, run `xattr -dr com.apple.quarantine .` in that folder once, or right-click the file, choose Open, then Open again.
+
 
 ## Requirements
 
@@ -53,7 +56,7 @@ Off by default. Run `./build/clocked_in --log` to record your own sessions to `p
 |---|---|
 | Click **WORK** / Space | Earn money |
 | Click an upgrade / keys 1-5 | Buy that upgrade |
-| Click **QUIT JOB** / Q | Quit for the next job (only at zero debt) |
+| Click **NEXT JOB** / Q | Move to the next job (only at zero debt) |
 | Esc / P | Pause |
 | Enter / click | Confirm on title and end screens |
 
