@@ -54,11 +54,9 @@ No violence, no mature content. The game jokes about debt, payday loans and bank
 
 ## AI disclosure
 
-Developed with AI assistance. Claude Code helped write most of the code, and Claude and ChatGPT helped draft and edit the documentation, presentation and this store page. The game design, playtests and balancing decisions are the developer's own. All visuals are drawn in code, and all sound effects are CC0 assets by Kenney. See `ATTRIBUTION.md` for details.
+Developed with AI assistance. Claude Code helped write some of the code, and Claude and ChatGPT helped draft and edit the documentation, presentation and this store page. The game design, playtests and balancing decisions are the developer's own. All visuals are drawn in code, and all sound effects are CC0 assets by Kenney. See `ATTRIBUTION.md` for details.
 
 ## Media
 
 - Trailer: `store/trailer.mp4` (78 s, 1920×1080, with the game's own sound effects)
 - Screenshots: `store/screenshot_01.png` to `store/screenshot_05.png` (1920×1080)
-
-The trailer and screenshots are real gameplay: the balancing bots from `src/sim.odin` play the unmodified game and its frames are recorded.
